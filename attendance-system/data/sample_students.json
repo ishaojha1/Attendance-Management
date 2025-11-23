@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "roll": "1001",
+      "name": "John Doe",
+      "dept": "Computer Science",
+      "year": 3
+    },
+    {
+      "roll": "1002",
+      "name": "Jane Smith",
+      "dept": "Mathematics",
+      "year": 2
+    },
+    {
+      "roll": "1003",
+      "name": "Bob Johnson",
+      "dept": "Physics",
+      "year": 4
+    },
+    {
+      "roll": "1004",
+      "name": "Alice Brown",
+      "dept": "Chemistry",
+      "year": 1
+    },
+    {
+      "roll": "1005",
+      "name": "Charlie Wilson",
+      "dept": "Biology",
+      "year": 2
+    }
+  ]
+}
